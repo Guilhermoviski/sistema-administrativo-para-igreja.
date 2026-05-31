@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>projeto bradesco</title>
     <link rel="stylesheet" href="../csss/main.css">
+    <link rel="stylesheet" href="../csss/membros.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
+
 <header>
     <aside class="sidebar">
         <div class="logo">Sistema Igreja</div>
@@ -24,5 +26,88 @@
         </nav>
     </aside>
 </header>
+<main>
+    <div class="conteudo">
+        <h1>Membros - Gestão de membros da igreja</h1>
+        <hr class="divisor2">
+    </div>
+
+<section class="statsinicial">
+    <article class="card">
+        <div class="icon">
+            <img src="../imgs/membros/totalMembros.png" alt="Total de membros">
+        </div>
+        <div class="info">
+            <strong class="numero">150</strong>
+            <span class="descricao">Total de Membros</span>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="icon">
+            <img src="../imgs/membros/novosMembros.png" alt="Novos membros">
+        </div>
+        <div class="info">
+            <strong class="numero">12</strong>
+            <span class="descricao">Novos Membros(30 dias)</span>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="icon">
+            <img src="../imgs/membros/Lideres.png" alt="Líderes">
+        </div>
+        <div class="info">
+            <strong class="numero">8</strong>
+            <span class="descricao">Líderes</span>
+        </div>
+    </article>
+
+    <article class="card">
+        <div class="icon">
+            <img src="../imgs/membros/MembrosAtivos.png" alt="Membros Ativos">
+        </div>
+        <div class="info">
+            <strong class="numero">142</strong>
+            <span class="descricao">Membros Ativos</span>
+        </div>
+    </article>
+</section>
+
+<div class="subtexto">
+  <h2>Lista de Membros</h2>
+  <button class="adicionar"><h2>+ Adicionar Membros</h2></button>
+</div>
+
+<table>
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Cargo</th>
+        <th>Telefone</th>
+        <th>E-mail</th>
+        <th>Status</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+
+<tbody>
+    <tr>
+        <td>João da silva</td>
+        <td>Membro</td>
+        <td>(61) 99999-1111</td>
+        <td>joão@gmail.com</td>
+        <td><span class="status bom">Ativo</span></td>
+
+        <td class="acoes">
+          <button class="editar">✏️</button>
+          <button class="Detalhes">👁️</button>
+          <button class="excluir">🗑️</button>
+        </td>
+    </tr>
+</tbody>
+
+</main>
+
 </body>
 </html>

@@ -1,0 +1,225 @@
+body {
+    margin: 0;
+    display: flex;
+    font-family: 'Inter', sans-serif;
+}
+
+main {
+    flex: 1;
+    background-color: #f4f6f8;
+}
+
+.logo {
+    padding: 10px;
+    padding-top: 0;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #1e293b;
+    color: white;
+    padding: 20px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.menu a:hover {
+    background-color: #3b82f6;
+}
+
+.divisor {
+    border: none;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.15);
+    margin: 20px 0px;
+}
+
+.divisor2 {
+    border: none;
+    height: 2px;
+    background-color: rgba(172, 0, 0, 0.15);
+    margin: 20px 0px;
+}
+
+/* Conteudo bruto */
+
+.conteudo {
+    flex: 1;
+    padding: 30px;
+    padding-top: 10px;
+}
+
+/* main */
+
+.statsinicial {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex: 1;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.icon img {
+    width: 60px;
+    height: 60px;
+}
+
+.info {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    flex-direction: column;
+}
+
+.numero {
+    font-size: 35px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.descricao {
+    font-size: 25px;
+    color: #64748b;
+}
+
+.section-resumo {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+.resumo {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex: 1;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+    
+
+
+
+.card-lista {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+/* Título */
+.card-lista h2 {
+  margin-bottom: 15px;
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Cabeçalho */
+thead {
+  background: #f0f0f0;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  font-weight: bold;
+}
+
+/* Linhas */
+tbody tr {
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+  background: #f9f9f9;
+}
+
+/* Status */
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 14px;
+}
+
+.bom {
+  background: #27ae60;
+}
+
+/* Botões */
+.acoes button {
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 0 3px;
+}
+
+.editar {
+  background: #f39c12;
+  color: white;
+}
+
+.Detalhes {
+  background: #3b82f6;
+}
+
+.excluir {
+  background: #e74c3c;
+  color: white;
+}
+
+.acoes button:hover {
+  opacity: 0.8;
+}
+
+.subtexto {
+  display: flex;
+  padding: 30px;
+  padding-top: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.adicionar {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 0 3px;
+  transition: 1s;
+}
